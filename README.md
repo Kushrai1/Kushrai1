@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="assets/banner.png" width="100%" alt="Kush Rai Developer Banner">
+</p>
 # Hi, I'm Kush Rai 👋
 
 ### Aspiring Software Developer | B.Tech CSE (AI & Data Science)
